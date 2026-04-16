@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:3000/api/release-notes-prompt)",
+      "Bash(netstat -ano)",
+      "Bash(tasklist /FI \"PID eq 9784\")",
+      "Bash(node -e \"const s=require\\('fs'\\).readFileSync\\('server.js','utf8'\\); console.log\\(s.includes\\('resolvedContentType'\\) ? 'OK - debug logging present' : 'MISSING'\\);\")"
+    ]
+  }
+}
