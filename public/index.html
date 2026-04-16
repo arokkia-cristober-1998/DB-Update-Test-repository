@@ -12894,7 +12894,7 @@ ${ownerLines || 'No owners assigned yet.'}`;
     // ── Async startup: load from DB first, then render ────────────────────────────
     (async () => {
       await load();              // Load user data from PostgreSQL first
-      await loadSampleData();   // Only runs on very first visit (sc_has_used_app not set)
+      // Sample data disabled — show empty state for new users
       loadReleaseNotes();
       await loadNotifications();
       loadNotifCheckState();
